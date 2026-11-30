@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#080b12"><meta name="description" content="Jarvis AI Assistant — browser voice workspace">
+  <title>Jarvis — AI Assistant</title><link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <div class="shell">
+    <aside class="sidebar">
+      <a class="brand" href="#"><span class="brand-mark">J</span><span>JARVIS<small>AI ASSISTANT</small></span></a>
+      <button class="new-chat" id="newChat">＋ <span>New conversation</span></button>
+      <div class="nav-label">WORKSPACE</div>
+      <button class="nav-item active"><span>◉</span> Assistant</button>
+      <button class="nav-item" id="dictationNav"><span>⌁</span> Voice dictation</button>
+      <div class="sidebar-bottom"><div class="connection"><i></i><span>Browser workspace</span></div><div class="user"><div class="avatar">M</div><span>My workspace<small>Web preview</small></span><button aria-label="Settings" id="settingsBtn">⚙</button></div></div>
+    </aside>
+    <main class="main">
+      <header class="topbar"><div class="mobile-brand">JARVIS <span>WEB</span></div><div class="top-status"><span class="status-dot"></span> WEB WORKSPACE</div><button class="icon-btn" id="helpBtn" aria-label="About">ⓘ</button></header>
+      <section class="content">
+        <div class="welcome" id="welcome">
+          <div class="eyebrow"><span class="spark">✦</span> YOUR PERSONAL AI WORKSPACE</div>
+          <h1>Good to have<br>you <em>back.</em></h1>
+          <p class="intro">Talk naturally. Capture your thoughts. Get things moving.</p>
+          <div class="orb-wrap"><div class="orb"><div class="orb-core"></div></div><span class="orb-caption">JARVIS IS READY</span></div>
+          <div class="quick-actions">
+            <button class="quick-card" data-prompt="Help me plan my day"><span>◷</span><b>Plan my day</b><small>Organize priorities and tasks</small></button>
+            <button class="quick-card" data-prompt="Help me write a professional email"><span>✎</span><b>Write something</b><small>Draft, rewrite, and refine</small></button>
+            <button class="quick-card" data-prompt="Help me brainstorm ideas"><span>✧</span><b>Brainstorm</b><small>Explore ideas together</small></button>
+          </div>
+        </div>
+        <div class="conversation hidden" id="conversation"><div class="messages" id="messages"></div></div>
+        <div class="composer-area">
+          <div class="composer">
+            <textarea id="prompt" rows="1" placeholder="Message Jarvis…"></textarea>
+            <div class="composer-tools"><div class="tool-hint">↵ to send <span>·</span> Use the mic to dictate</div><div class="actions"><button class="mic-btn" id="micBtn" title="Start voice input" aria-label="Start voice input">🎙</button><button class="send-btn" id="sendBtn" aria-label="Send message">↑</button></div></div>
+          </div>
+          <div class="notice" id="notice">This web preview includes browser voice input. Connect an AI provider backend to enable assistant replies.</div>
+        </div>
+      </section>
+    </main>
+  </div>
+  <dialog id="infoDialog"><button class="close" id="closeDialog">×</button><div class="eyebrow">JARVIS WEB</div><h2>Browser edition</h2><p>This is a separate web client. Microphone input uses your browser's speech-recognition support when available. AI responses, account sync, and desktop-only controls require a secure web backend and are not connected in this preview.</p><p class="dialog-foot">The original Electron desktop app remains unchanged.</p></dialog>
+  <script src="./app.js"></script>
+</body></html>
